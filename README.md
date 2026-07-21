@@ -1,7 +1,6 @@
-# <a href="https://www.linkedin.com/in/joshmadakor/">Josh Madakor</a>'s IT and Cybersecurity Project Portfolio 🔐
+# <a href="https://www.linkedin.com/in/abdisaed/">Abdi Saed</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
-
+I'm passionate about Cloud Security, Cybersecurity, and AI Security, and I enjoy solving complex security challenges through hands-on projects. From identity protection, cloud security, and vulnerability management to threat detection, incident response, and security automation, my projects reflect practical solutions for securing modern enterprise environments. They showcase my commitment to continuously learning, strengthening security operations, and staying ahead of the evolving cyber threat landscape. Feel free to explore my repositories and see the work I've put into building resilient, secure, and intelligent security solutions.
 
 ## ⚠️ Vulnerability Management Projects
 
@@ -12,26 +11,24 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
 
-<hr/>
+---
 
 ## 🤳 Connect With Me
 
-[<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="___________ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+<a href="https://www.youtube.com/@YOUR_CHANNEL">
+  <img align="left" alt="YouTube" width="30px" src="https://img.icons8.com/color/48/youtube-play.png"/>
+</a>
 
-[twitter]: https://twitter.com/___________
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
-[linkedin]: https://linkedin.com/in/___________
+<a href="https://x.com/YOUR_USERNAME">
+  <img align="left" alt="X (Twitter)" width="30px" src="https://img.icons8.com/color/48/twitterx.png"/>
+</a>
 
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+<a href="https://www.linkedin.com/in/abdisaed/">
+  <img align="left" alt="LinkedIn" width="30px" src="https://img.icons8.com/color/48/linkedin.png"/>
+</a>
 
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+<a href="https://www.instagram.com/YOUR_USERNAME/">
+  <img align="left" alt="Instagram" width="30px" src="https://img.icons8.com/color/48/instagram-new.png"/>
+</a>
+
+<br clear="left"/>
