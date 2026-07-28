@@ -1,34 +1,110 @@
-# <a href="https://www.linkedin.com/in/abdisaed/">Abdi Saed</a>'s IT and Cybersecurity Project Portfolio 🔐
+# Abdi Saed's Cybersecurity & Cloud Security Portfolio 🔐
 
-I'm passionate about Cloud Security, Cybersecurity, and AI Security, and I enjoy solving complex security challenges through hands-on projects. From identity protection, cloud security, and vulnerability management to threat detection, incident response, and security automation, my projects reflect practical solutions for securing modern enterprise environments. They showcase my commitment to continuously learning, strengthening security operations, and staying ahead of the evolving cyber threat landscape. Feel free to explore my repositories and see the work I've put into building resilient, secure, and intelligent security solutions.
+I'm passionate about cybersecurity and enjoy solving complex security challenges through hands-on projects. My portfolio showcases practical experience across cloud security, vulnerability management, threat hunting, web application security, AI security, network security, security automation, and scripting.
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/joshcybertest/vulnerability-management-program)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
-
-## 🚨 Threat Hunting and Security Operations
-
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
+Each project demonstrates real-world implementation, security best practices, and technical documentation commonly used in enterprise environments.
 
 ---
 
-## 🤳 Connect With Me
+# ⚠️ Vulnerability Management
 
-<a href="https://www.youtube.com/@YOUR_CHANNEL">
-  <img align="left" alt="YouTube" width="30px" src="https://img.icons8.com/color/48/youtube-play.png"/>
-</a>
+- **Vulnerability Management Program Implementation**
+- **Programmatic Vulnerability Remediations (PowerShell, Bash & Shell)**
+- **Patch Management & Remediation Workflow** *(Coming Soon)*
 
-<a href="https://x.com/YOUR_USERNAME">
-  <img align="left" alt="X (Twitter)" width="30px" src="https://img.icons8.com/color/48/twitterx.png"/>
-</a>
+---
 
-<a href="https://www.linkedin.com/in/abdisaed/">
-  <img align="left" alt="LinkedIn" width="30px" src="https://img.icons8.com/color/48/linkedin.png"/>
-</a>
+# 🚨 Threat Hunting & Security Operations
 
-<a href="https://www.instagram.com/YOUR_USERNAME/">
-  <img align="left" alt="Instagram" width="30px" src="https://img.icons8.com/color/48/instagram-new.png"/>
-</a>
+- **Threat Hunting Scenario (Tor Browser Usage)**
+- **Microsoft Sentinel Detection Engineering** *(Coming Soon)*
+- **Incident Response Investigation** *(Coming Soon)*
 
-<br clear="left"/>
+---
+
+# ☁️ Cloud Security
+
+- **Azure Security Hardening** *(Coming Soon)*
+- **Microsoft Defender for Cloud** *(Coming Soon)*
+- **Identity & Access Management (Entra ID)** *(Coming Soon)*
+- **Zero Trust Implementation** *(Coming Soon)*
+
+---
+
+# 🌐 Web Application Security
+
+- **OWASP Top 10 Security Assessment** *(Coming Soon)*
+- **Web Application Penetration Testing Lab** *(Coming Soon)*
+- **Secure HTTP Headers & TLS Hardening** *(Coming Soon)*
+- **Burp Suite Web Security Assessment** *(Coming Soon)*
+
+---
+
+# 🌍 Network Security
+
+- **Firewall Configuration & Hardening** *(Coming Soon)*
+- **Network Traffic Analysis (Wireshark)** *(Coming Soon)*
+- **IDS/IPS Implementation** *(Coming Soon)*
+- **Network Segmentation Lab** *(Coming Soon)*
+
+---
+
+# 🤖 AI Security
+
+- **AI Security Risk Assessment** *(Coming Soon)*
+- **Prompt Injection Testing Lab** *(Coming Soon)*
+- **Secure AI Application Architecture** *(Coming Soon)*
+- **LLM Threat Modeling** *(Coming Soon)*
+
+---
+
+# 🐍 Python & Security Automation
+
+- **Python Security Automation Scripts** *(Coming Soon)*
+- **Log Analysis with Python** *(Coming Soon)*
+- **Automated Vulnerability Reporting** *(Coming Soon)*
+- **Security API Integrations** *(Coming Soon)*
+
+---
+
+# 💻 PowerShell, Bash & Scripting
+
+- **Windows Security Automation**
+- **Linux Hardening Scripts**
+- **PowerShell Administration**
+- **Bash Automation**
+
+---
+
+# 🛠️ Technologies
+
+`Azure`
+`Microsoft Sentinel`
+`Microsoft Defender`
+`Tenable`
+`Nessus`
+`PowerShell`
+`Python`
+`Bash`
+`Linux`
+`Windows Server`
+`Active Directory`
+`OWASP`
+`Burp Suite`
+`Wireshark`
+`Git`
+`GitHub`
+`KQL`
+
+---
+
+# 📜 Certifications
+
+- CISA
+- CompTIA Security+
+
+---
+
+# 🤝 Connect With Me
+
+LinkedIn • GitHub • Email
