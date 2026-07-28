@@ -8,7 +8,7 @@ Each project demonstrates real-world implementation, security best practices, an
 
 # ⚠️ Vulnerability Management
 
-- **Vulnerability Management Program Implementation**
+- **[Vulnerability Management Program Implementation](https://github.com/Abdi-Saed/Vulnerability-Management-Program)**
 - **Programmatic Vulnerability Remediations (PowerShell, Bash & Shell)**
 - **Patch Management & Remediation Workflow** *(Coming Soon)*
 
