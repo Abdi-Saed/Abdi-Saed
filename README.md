@@ -33,11 +33,9 @@ Each project demonstrates real-world implementation, security best practices, an
 
 # 🌐 Web Application Security
 
-- **OWASP Top 10 Security Assessment** *(Coming Soon)*
-- **Web Application Penetration Testing Lab** *(Coming Soon)*
-- **Secure HTTP Headers & TLS Hardening** *(Coming Soon)*
-- **Burp Suite Web Security Assessment** *(Coming Soon)*
-
+- **[Web Security Labs](https://github.com/Abdi-Saed/web-security-labs)**: hands-on PortSwigger Web Security Academy labs using Burp Suite, covering 30 vulnerability classes (SQLi, XSS, SSRF, access control, JWT, and more) with notes on detection and remediation
+- **OWASP Top 10 Security Assessment** *(In progress)*
+- **Secure HTTP Headers & TLS Hardening** *(Planned)*
 ---
 
 # 🌍 Network Security
