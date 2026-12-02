@@ -33,6 +33,12 @@ One or two sentences: what the tool automates and the time or effort it saves.
 `Python` `PowerShell` `Tenable API`
 -->
 
+### [AI Security Notes](https://github.com/Abdi-Saed/ai-security-notes) *(in progress)*
+
+Study notes, labs, and write-ups on how LLM applications are attacked and defended, starting with how LLMs work and why prompt injection happens. All testing is limited to authorized labs and systems I control.
+
+`LLM Security` `Prompt Injection` `OWASP Top 10 for LLMs`
+
 ### [SC-500 Labs](https://github.com/Abdi-Saed/sc-500-labs) *(in progress)*
 
 Preparation for Microsoft SC-500 (Cloud & AI Security Engineer): written lessons on Microsoft Entra ID authentication and Conditional Access, with hands-on labs on MFA, passkeys, and Conditional Access policies.
@@ -47,6 +53,7 @@ Working through all 30 PortSwigger Web Security Academy topics, with a write-up 
 
 ## Skills
 
+- **AI Security:** OWASP Top 10 for LLM Applications · Prompt Injection · LLM Application Security
 - **Cloud & Identity:** Azure · Microsoft Entra ID · Active Directory
 - **Security Operations:** Microsoft Sentinel · Microsoft Defender · KQL
 - **Vulnerability Management:** Tenable · Nessus
