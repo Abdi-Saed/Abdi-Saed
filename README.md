@@ -56,7 +56,8 @@ Working through all 30 PortSwigger Web Security Academy topics, with a write-up 
 - **Security Operations:** Threat Hunting · Incident Response · Microsoft Sentinel · Microsoft Defender for Endpoint · KQL
 - **Vulnerability Management:** Tenable · Nessus
 - **Web Application Security:** Burp Suite · OWASP Top 10
-- **Automation & Scripting:** PowerShell · Python · Bash · Linux · Windows Server · Wireshark · Git
+- **Automation & Scripting:** PowerShell · Python · Bash
+- **Platforms & Tools:** Linux · Windows Server · Wireshark · Git
 
 ## Certifications
 
