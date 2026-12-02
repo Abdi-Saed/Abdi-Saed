@@ -53,7 +53,7 @@ Working through all 30 PortSwigger Web Security Academy topics, with a write-up 
 
 - **AI Security:** OWASP Top 10 for LLM Applications · Prompt Injection · LLM Application Security
 - **Cloud & Identity:** Azure · Microsoft Entra ID · Active Directory
-- **Security Operations:** Microsoft Sentinel · Microsoft Defender · KQL
+- **Security Operations:** Threat Hunting · Incident Response · Microsoft Sentinel · Microsoft Defender for Endpoint · KQL
 - **Vulnerability Management:** Tenable · Nessus
 - **Application Security:** Burp Suite · OWASP Top 10
 - **Scripting & Tools:** PowerShell · Python · Bash · Linux · Windows Server · Wireshark · Git
