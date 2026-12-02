@@ -17,13 +17,11 @@ Built an end-to-end program in an Azure lab, from policy and stakeholder approva
 
 `Tenable` `Nessus` `Azure` `PowerShell` `Bash`
 
-<!--
-### [Threat Hunting & Incident Response in Microsoft Sentinel](https://github.com/Abdi-Saed/REPO-NAME)
+### Threat Hunting & Incident Response in Microsoft Sentinel *(in progress)*
 
-One or two sentences: the attack simulated, the KQL detections built, and the result.
+Hunting for threats in an Azure cyber range with Microsoft Sentinel and Defender for Endpoint: writing KQL detections, investigating incidents, and documenting each case from alert to response.
 
 `Microsoft Sentinel` `Defender for Endpoint` `KQL` `Azure`
--->
 
 <!--
 ### [Security Automation Project](https://github.com/Abdi-Saed/REPO-NAME)
