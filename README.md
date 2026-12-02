@@ -2,7 +2,7 @@
 
 AI Security · Cloud Security · Azure · Microsoft Security · Security Automation
 
-I build and document hands-on security projects focused on AI security and cloud security in Azure, covering identity, vulnerability management, web application security, and automation.
+I build and document hands-on security projects focused on AI security and Azure cloud security, covering identity, threat hunting and incident response, vulnerability management, web application security, and security automation.
 
 <!--
 Contact links: replace each placeholder, then delete this comment line and the markers around this block.
@@ -55,8 +55,8 @@ Working through all 30 PortSwigger Web Security Academy topics, with a write-up 
 - **Cloud & Identity:** Azure · Microsoft Entra ID · Active Directory
 - **Security Operations:** Threat Hunting · Incident Response · Microsoft Sentinel · Microsoft Defender for Endpoint · KQL
 - **Vulnerability Management:** Tenable · Nessus
-- **Application Security:** Burp Suite · OWASP Top 10
-- **Scripting & Tools:** PowerShell · Python · Bash · Linux · Windows Server · Wireshark · Git
+- **Web Application Security:** Burp Suite · OWASP Top 10
+- **Automation & Scripting:** PowerShell · Python · Bash · Linux · Windows Server · Wireshark · Git
 
 ## Certifications
 
