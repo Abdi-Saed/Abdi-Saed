@@ -1,8 +1,8 @@
 # Abdi Saed
 
-Cloud & AI Security | Azure · Microsoft Security · Security Automation
+AI Security · Cloud Security · Azure · Microsoft Security · Security Automation
 
-I build and document hands-on security projects in Azure lab environments, covering vulnerability management, cloud identity, web application security, and automation.
+I build and document hands-on security projects focused on AI security and cloud security in Azure, covering identity, vulnerability management, web application security, and automation.
 
 <!--
 Contact links: replace each placeholder, then delete this comment line and the markers around this block.
